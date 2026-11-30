@@ -20,17 +20,17 @@
 # Maps (use the name or the number in run_rnr_maps(maps = ...)):
 #   0  "context"            Map_00_Australia_context
 #   1  "site_local"         Map_01_Sites_local_labels
-#   2  "site_ordered"       Map_02_Sites_ordered_labels
+#   2  "site_ordered"       Map_02_Sites_ordered_labels                    (default)
 #   3  "species_local"      Map_03_Species_local_labels
-#   4  "species_ordered"    Map_04_Species_ordered_labels
+#   4  "species_ordered"    Map_04_Species_ordered_labels                  (default)
 #   5  "species_no_labels"  Map_05_Species_no_labels
 #   6  "sampling_effort"    Map_06_Sampling_effort
 #   7  "species_facets"     Map_07_Species_facets (only when >1 species)
 #   8  "longitude_profile"  Map_08_Longitude_profile
 #   9  "latitude_profile"   Map_09_Latitude_profile
 #   10 "species_points"     Map_10_All_species_points_with_inset
-#   11 "site"               Map_11_All_site_labels_with_inset              (default)
-#   12 "species"            Map_12_All_site_labels_by_species_with_inset   (default)
+#   11 "site"               Map_11_All_site_labels_with_inset
+#   12 "species"            Map_12_All_site_labels_by_species_with_inset
 #   13 "site_numbers"       Map_13_All_site_numbers_with_inset
 #   14 "species_numbers"    Map_14_All_site_numbers_by_species_with_inset
 #   "all" = all of the above; "none" (or FALSE / character(0)) = no maps.
@@ -4062,7 +4062,7 @@ rnr_map_catalogue <- data.frame(
             "inset,numbered", "inset,numbered"),
   stringsAsFactors = FALSE
 )
-rnr_map_default_maps <- c("site", "species")
+rnr_map_default_maps <- c("site_ordered", "species_ordered")   # Map_02 + Map_04: labels in one right-hand column
 
 # Turns a maps argument into catalogue row numbers. Accepts keys ("site"),
 # numbers (11 or "11"), stems ("Map_11_All_site_labels_with_inset" or "Map_11"),
